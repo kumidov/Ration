@@ -1,6 +1,6 @@
 <div align="center">
 
-# Рацион
+[![Рацион — дневник питания](docs/banner.png)](https://ration.kumidov-ration.workers.dev/)
 
 **Личный дневник питания и трекер КБЖУ**
 
