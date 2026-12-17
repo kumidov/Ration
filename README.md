@@ -11,6 +11,9 @@
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)](wrangler.jsonc)
 [![Tests](https://img.shields.io/badge/Tests-8%20unit-35A67D?style=flat-square)](checks/nutrition.test.js)
 
+**[Открыть Рацион ↗](https://ration.kumidov-ration.workers.dev/)**
+
+
 [Быстрый старт](#быстрый-старт) · [Возможности](#возможности) · [Архитектура](#архитектура) · [Документация](docs/README.md)
 
 </div>
