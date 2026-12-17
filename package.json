@@ -1,0 +1,17 @@
+{
+  "name": "ration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Личный дневник питания: калории, КБЖУ, продукты и дневные цели.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test checks/*.test.js",
+    "check": "node --check public/app.js && node --check public/core.js && npm test",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

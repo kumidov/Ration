@@ -1,0 +1,21 @@
+РАЦИОН — ИНСТРУКЦИЯ ЗАПУСКА
+
+Требования: Node.js 22+ и npm.
+
+Локально:
+  npm install
+  npm run dev
+
+Проверки:
+  npm test
+  npm run check
+
+Cloudflare Workers:
+  npx wrangler login
+  npm run deploy
+
+Или подключите GitHub-репозиторий через Cloudflare Workers Builds.
+Имя Worker: ration, ветка: main, команда deploy: npx wrangler deploy.
+Сборка не требуется, файлы размещаются из каталога public.
+
+Документация: docs/README.md
